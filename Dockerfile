@@ -1,7 +1,7 @@
-FROM node:20-alpine
+FROM node:24-alpine
 
-ENV TMX_PATH tmx-venus \
-    TMX_NAME "TMX Venus"
+ENV TMX_PATH=tmx-venus \
+    TMX_NAME="TMX Venus"
 
 LABEL name=${TMX_NAME}
 
